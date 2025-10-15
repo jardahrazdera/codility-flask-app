@@ -1,0 +1,5 @@
+services:
+  flask-app:
+    build: .
+    network_mode: host
+    container_name: codility-flask-app
